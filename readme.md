@@ -7,6 +7,7 @@ Access to safe drinking water is a fundamental human right. This project analyze
 The dataset contains 3276 samples with 10 chemical features such as pH, Hardness, Solids, Chloramines, Sulfate, Conductivity, Organic Carbon, Trihalomethanes, and Turbidity.
 
 ****Features of This Project****
+
 ✅ Complete EDA with visualizations
 
 ✅ Missing value handling
